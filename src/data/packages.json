@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Bali Adventure",
+    "location": "Bali, Indonesia",
+    "duration": "5 Days / 4 Nights",
+    "price": 45000,
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900",
+    "description": "Explore beaches, temples and beautiful resorts.",
+    "destination": "Bali, Indonesia",
+    "durationDays": 5,
+    "highlights": [
+      "Uluwatu Temple visit",
+      "Tegallalang rice terraces",
+      "Beach and resort stay"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Paris Holiday",
+    "location": "Paris, France",
+    "duration": "6 Days / 5 Nights",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900",
+    "description": "Enjoy the Eiffel Tower and romantic city views.",
+    "destination": "Paris, France",
+    "durationDays": 6,
+    "highlights": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Seine river cruise"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Manali Trip",
+    "location": "Manali, India",
+    "duration": "4 Days / 3 Nights",
+    "price": 15000,
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=900",
+    "description": "Experience mountain views and adventure activities.",
+    "destination": "Manali, India",
+    "durationDays": 4,
+    "highlights": [
+      "Solang Valley",
+      "Hadimba Temple",
+      "Mountain sightseeing"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "Bali",
+    "location": "Indonesia",
+    "region": "Asia",
+    "category": "Beach",
+    "price": 45000,
+    "description": "Explore beautiful beaches, temples and tropical nature.",
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900",
+    "attractions": [
+      "Uluwatu Temple",
+      "Tegallalang Rice Terraces",
+      "Seminyak Beach"
+    ],
+    "bestTime": "April to October",
+    "travelInfo": "Fly to Ngurah Rai International Airport. Local taxis and ride-hailing services are available."
+  },
+  {
+    "id": 2,
+    "name": "Paris",
+    "location": "France",
+    "region": "Europe",
+    "category": "City",
+    "price": 85000,
+    "description": "Experience romantic streets and iconic architecture.",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900",
+    "attractions": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Notre-Dame Cathedral"
+    ],
+    "bestTime": "April to June and September to October",
+    "travelInfo": "Arrive at Charles de Gaulle Airport. The Metro is a convenient way to explore the city."
+  },
+  {
+    "id": 3,
+    "name": "Switzerland",
+    "location": "Swiss Alps",
+    "region": "Europe",
+    "category": "Mountain",
+    "price": 120000,
+    "description": "Enjoy snowy mountains and beautiful landscapes.",
+    "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=900",
+    "attractions": [
+      "Jungfraujoch",
+      "Lake Geneva",
+      "Mount Titlis"
+    ],
+    "bestTime": "June to September for hiking; December to March for snow",
+    "travelInfo": "Fly to Zurich or Geneva. Trains connect major towns and mountain destinations."
+  },
+  {
+    "id": 4,
+    "name": "Goa",
+    "location": "India",
+    "region": "Asia",
+    "category": "Beach",
+    "price": 18000,
+    "description": "Enjoy beaches, sunsets and exciting activities.",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900",
+    "attractions": [
+      "Baga Beach",
+      "Fort Aguada",
+      "Dudhsagar Falls"
+    ],
+    "bestTime": "November to February",
+    "travelInfo": "Reach Goa by train, road or flight. Local buses, taxis and rental scooters are common options."
+  },
+  {
+    "id": 5,
+    "name": "Dubai",
+    "location": "United Arab Emirates",
+    "region": "Middle East",
+    "category": "City",
+    "price": 55000,
+    "description": "Discover luxury shopping and desert adventures.",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900",
+    "attractions": [
+      "Burj Khalifa",
+      "Dubai Mall",
+      "Palm Jumeirah"
+    ],
+    "bestTime": "November to March",
+    "travelInfo": "Fly to Dubai International Airport. The Metro connects many popular city areas."
+  },
+  {
+    "id": 6,
+    "name": "Manali",
+    "location": "India",
+    "region": "Asia",
+    "category": "Mountain",
+    "price": 15000,
+    "description": "Enjoy peaceful mountains and beautiful valleys.",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=900",
+    "attractions": [
+      "Solang Valley",
+      "Hadimba Temple",
+      "Atal Tunnel"
+    ],
+    "bestTime": "March to June and December to February",
+    "travelInfo": "The nearest major airport is Bhuntar. Buses and taxis connect Manali with nearby towns."
+  },
+  {
+    "id": 7,
+    "name": "Santorini",
+    "location": "Greece",
+    "region": "Europe",
+    "category": "Beach",
+    "price": 95000,
+    "description": "Discover whitewashed villages and blue sea views.",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900",
+    "attractions": [
+      "Oia Village",
+      "Fira",
+      "Red Beach"
+    ],
+    "bestTime": "April to October",
+    "travelInfo": "Reach Santorini by flight or ferry from Athens. Local buses connect the main villages."
+  },
+  {
+    "id": 8,
+    "name": "Tokyo",
+    "location": "Japan",
+    "region": "Asia",
+    "category": "City",
+    "price": 78000,
+    "description": "Experience modern culture, food and historic temples.",
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4de481c35?w=900",
+    "attractions": [
+      "Senso-ji Temple",
+      "Shibuya Crossing",
+      "Tokyo Skytree"
+    ],
+    "bestTime": "March to May and September to November",
+    "travelInfo": "Fly to Haneda or Narita Airport. Tokyo has an extensive train and subway network."
+  }
+]
